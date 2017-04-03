@@ -1,6 +1,6 @@
 # Una Gauchada por ©GSoft
-##Grupo 29.
-##Integrantes:
+## Grupo 29.
+## Integrantes:
 Paredes Ruíz, Daniela Alejandra. <br>
 Margueliche, Federico Javier. <br>
 Lorenzo, Isidro.
