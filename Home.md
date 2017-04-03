@@ -1,4 +1,4 @@
-# Una Gauchada por GSoft
+# Una Gauchada por ©GSoft
 ## Integrantes:
 Paredes Ruíz, Daniela Alejandra. <br>
 Margueliche, Federico Javier. <br>
