@@ -1,9 +1,9 @@
 # GSoft
-###Primera entrevista:
+### Primera entrevista:
 [Documento con la 1º entrevista]<br><br>
-###Segunda entrevista:
+### Segunda entrevista:
 [Documento con la 2º entrevista]<br><br>
-###SRS:
+### SRS:
 [Documento con la SRS]
 
 
