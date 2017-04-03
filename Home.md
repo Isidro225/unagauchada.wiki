@@ -1,4 +1,8 @@
-# GSoft
+# Una Gauchada por GSoft
+## Integrantes:
+Paredes Ruíz, Daniela Alejandra. <br>
+Margueliche, Federico Javier. <br>
+Lorenzo, Isidro.
 ### Primera entrevista:
 [Documento con la 1º entrevista]<br><br>
 ### Segunda entrevista:
