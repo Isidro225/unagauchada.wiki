@@ -9,7 +9,7 @@ Lorenzo, Isidro.
 ### Segunda entrevista:
 [Documento con la 2º entrevista](https://drive.google.com/file/d/0Bz3kQrxQi0DkWWVMVWJxWXN0b3M/view)
 ### SRS:
-[Documento con la SRS]
+[Documento con la SRS](https://drive.google.com/open?id=0Bz3kQrxQi0DkNnB1VGJVXy1GRkE)
 
 
 
