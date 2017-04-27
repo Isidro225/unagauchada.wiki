@@ -9,7 +9,8 @@ Lorenzo, Isidro.
 ### [2º Entrevista](https://drive.google.com/file/d/0Bz3kQrxQi0DkWWVMVWJxWXN0b3M/view)
 ### [SRS](https://drive.google.com/file/d/0Bz3kQrxQi0DkYnp6V19vTy1Ta2M/view)
 
-
-
+## Segunda Entrega:
+### [Historias de usuarios](https://www.pivotaltracker.com/n/projects/1997513)
+### [Diagrama UML](https://drive.google.com/open?id=0Bz3kQrxQi0DkdGphSWFRc3M4aDg)
 
 
