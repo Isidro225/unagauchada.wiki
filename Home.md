@@ -6,7 +6,7 @@ Margueliche, Federico Javier. <br>
 Lorenzo, Isidro.
 ## Primera Entrega:
 ### [1º Entrevista](https://drive.google.com/file/d/0Bz3kQrxQi0DkdExidlFWLXRYcjA/view)
-### [2º Entrevista](https://drive.google.com/file/d/0Bz3kQrxQi0DkWWVMVWJxWXN0b3M/view)
+### [2º Entrevista](https://drive.google.com/file/d/0Bz3kQrxQi0DkWWVMVWJxWXN0b3M/view?usp=sharing)
 ### [SRS](https://drive.google.com/file/d/0Bz3kQrxQi0DkYnp6V19vTy1Ta2M/view)
 
 ## Segunda Entrega:
