@@ -13,4 +13,8 @@ Lorenzo, Isidro.
 ### [Historias de usuarios](https://www.pivotaltracker.com/n/projects/1997513)
 ### [Diagrama UML](https://drive.google.com/open?id=0Bz3kQrxQi0DkdGphSWFRc3M4aDg)
 
+## Tercera Entrega:
+### [PGP](https://drive.google.com/open?id=0Bz3kQrxQi0DkTEpaUExxUTFnT3M)
+### [Riesgos]()
+
 
