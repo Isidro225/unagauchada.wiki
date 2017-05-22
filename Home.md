@@ -15,6 +15,6 @@ Lorenzo, Isidro.
 
 ## Tercera Entrega:
 ### [PGP](https://drive.google.com/open?id=0Bz3kQrxQi0DkTEpaUExxUTFnT3M)
-### [Riesgos]()
+### [Riesgos](https://drive.google.com/open?id=0Bz3kQrxQi0Dka0d4TzVRWEsyUjQ)
 
 
